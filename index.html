@@ -69,7 +69,8 @@ dialog p{color:#c1cee3;font-size:15px}
 .mrow{border-top:1px solid var(--line);padding:10px 0;font-size:15px}
 .mrow output{color:var(--mint);font-variant-numeric:tabular-nums}
 .formula{font-variant-numeric:tabular-nums;background:#142442;border-radius:10px;padding:13px 15px;color:#f2f6ff;line-height:1.55;font-size:15px}
-.outer{display:flex;gap:12px;flex-wrap:wrap;font-size:14px}
+.outer{display:grid;grid-template-columns:auto auto;justify-content:start;gap:12px 22px;font-size:14px}
+@media(max-width:410px){.outer{grid-template-columns:1fr;gap:12px}}
 @media(min-width:1031px) and (max-height:770px){.hero{min-height:420px}.lab{padding:16px 0 21px}.labcap{margin-bottom:14px}.thesis{padding:23px 0}}
 @media(min-width:1600px){#choice{padding-left:54px}.inputs{gap:65px}}
 @media(max-width:1030px){#frame{width:90vw}h1{font-size:5.6vw}.inputs{gap:3vw}#choice{padding-left:3vw}.row{font-size:14px}.fields{font-size:11px}.subtitle{max-width:25em}#sculpt>svg{width:110%;left:-3%}}
@@ -138,7 +139,7 @@ dialog p{color:#c1cee3;font-size:15px}
 <p class="formula" id="calc"></p>
 <p>The white tick on the price slider marks the break-even price when one exists. A meeting is worth 4.10 points more than a miss in this model. Computation costs 0.018 and certification costs 0.012. Net points measure the change from using a ready pair instead of the local plan. The team can decline it.</p>
 <p>This exact calculation uses synthetic prices. The animated knot represents the three disciplines. It carries no physical measurements.</p>
-<div class="outer"><a target="_blank" rel="noopener" href="https://openreview.net/forum?id=meGaGboi1G">Workshop paper, App. F–G</a><a target="_blank" rel="noopener" href="https://github.com/sunshineluyao/Q-CoTrust/blob/f8a08d7285c570243dbd3058b05e230656f564a6/docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf#page=17">Slide 17</a><a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.25125907">Software v2</a></div>
+<div class="outer"><a target="_blank" rel="noopener" href="https://openreview.net/forum?id=meGaGboi1G">Workshop paper, App. F–G</a><a target="_blank" rel="noopener" href="https://github.com/Q-CoTrust/role-separated-benchmark">Original experiments</a><a target="_blank" rel="noopener" href="https://github.com/sunshineluyao/Q-CoTrust/blob/f8a08d7285c570243dbd3058b05e230656f564a6/docs/talks/satquml/Q-CoTrust-Interdisciplinary.pdf#page=17">Talk, slide 17</a><a target="_blank" rel="noopener" href="https://doi.org/10.5281/zenodo.25125907">Software v2</a></div>
 </dialog>
 <script>
 "use strict";
